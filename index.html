@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#08090D" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-default>Sahayak AI — Your Smart Business Assistant</title>
+    <meta name="description" content="Sahayak AI is an intelligent AI chatbot that answers from your company documents first, captures leads, and escalates to humans when it matters." />
+    <meta property="og:title" content="Sahayak AI — Your Smart Business Assistant" />
+    <meta property="og:description" content="Sahayak AI is an intelligent AI chatbot that answers from your company documents first, captures leads, and escalates to humans when it matters." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        var t = localStorage.getItem('sahayak_theme');
+        if (t === 'light') {
+          document.documentElement.classList.remove('dark');
+          document.documentElement.style.colorScheme = 'light';
+        } else {
+          document.documentElement.classList.add('dark');
+          document.documentElement.style.colorScheme = 'dark';
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
